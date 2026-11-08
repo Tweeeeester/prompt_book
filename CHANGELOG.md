@@ -17,3 +17,4 @@
   - **Verifiable goals**: define success criteria before writing code; state a plan with verification steps for multi-step tasks
   - **One question at a time**: never bundle multiple decision-making questions in one response
   - Removed conflicting "MUST leave the codebase cleaner than you found it" rule (superseded by surgical changes principle)
+- Added Pull Requests (Forgejo) section to `CLAUDE.global.md` so Claude uses `fj` (forgejo-cli) against git.emriss.cloud instead of `gh`, and always passes `--body` to avoid fj hanging on an editor

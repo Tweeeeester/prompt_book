@@ -42,6 +42,13 @@ Follow this process for all new projects:
   - Use format: `## [Unreleased]` section with `### Added / Changed / Fixed` bullets
   - One entry per logical change, not per file touched
 
+## Pull Requests (Forgejo)
+
+- Remote is Forgejo (git.emriss.cloud), not GitHub — MUST NOT use `gh`; use `fj`
+- Create: `fj -H git.emriss.cloud pr create --base main --head <branch> --body "..." "<title>"`
+  - MUST always pass `--body` (or `--autofill`) — otherwise fj opens an editor and hangs
+- Other: `fj -H git.emriss.cloud pr search | view <n> | status <n> | comment <n>`
+
 ## Verification
 
 - For multi-step tasks, state a brief plan with a verification step at each stage
